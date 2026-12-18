@@ -147,7 +147,8 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
 
-  /* ── 9. TESTIMONIAL SLIDER ── */
+  /* ── 9. TESTIMONIAL SLIDER (only if the section exists) ── */
+  if (document.getElementById('testimonialTrack')) {
   const track = document.getElementById('testimonialTrack');
   const cards = track.querySelectorAll('.testimonial-card');
   const dotsWrap = document.getElementById('sliderDots');
@@ -173,6 +174,8 @@ document.addEventListener('DOMContentLoaded', () => {
   function resetAuto() { clearInterval(autoSlide); autoSlide = setInterval(() => goTo(currentSlide + 1), 5000); }
   resetAuto();
 
+
+  }
 
   /* ── 10. RADAR CHART (Canvas) ── */
   const canvas = document.getElementById('radarChart');
