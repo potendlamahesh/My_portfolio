@@ -304,18 +304,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
 
-  /* ── 12. DOWNLOAD CV (demo) ── */
-  document.getElementById('downloadCV').addEventListener('click', e => {
-    e.preventDefault();
-    const a = document.createElement('a');
-    a.href = '#';
-    a.download = 'Alex_Carter_CV.pdf';
-    // In real portfolio: a.href = 'path/to/cv.pdf';
-    alert('📄 CV download would start here. Add your CV file path to the JS!');
-  });
-
-
-  /* ── 13. PARALLAX HERO SHAPES ── */
+/* ── 13. PARALLAX HERO SHAPES ── */
   window.addEventListener('mousemove', e => {
     const xPct = (e.clientX / window.innerWidth - .5) * 20;
     const yPct = (e.clientY / window.innerHeight - .5) * 20;
